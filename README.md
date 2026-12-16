@@ -2,10 +2,6 @@
 
 **Software Developer** building automation tools and AI-powered projects.
 
-- 🎬 Currently working on **Holijoy**: an automated video production pipeline that turns scripts into ready-to-post vertical videos
-- 🤖 Interested in automation, AI integrations and creative coding
-- 🌱 Always learning and building new things
-
 ## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
