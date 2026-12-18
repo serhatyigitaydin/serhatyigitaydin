@@ -1,6 +1,13 @@
 # Hi, I'm Serhat Yiğit Aydın 👋
 
-**Software Developer** building automation tools and AI-powered projects.
+**Software Developer** working where software engineering meets music technology.
+
+I build automation tools, AI-powered applications and VST3 audio plugins, with a focus on clean, reliable software that is simple to use.
+
+## 💼 What I Do
+
+- **Software Development:** web applications, automation workflows and AI-powered tools
+- **Audio Plugin Development:** VST3 plugins in C++ with the JUCE framework, from real-time audio processing to user interface design
 
 ## 📫 Connect
 
